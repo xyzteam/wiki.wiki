@@ -2,8 +2,11 @@ This is the Wiki for xyzteam.
 
 ## Rule for Editing Wiki
 
-1. Keep topic focus on.
-2. Use code style for `code` and `command`.
+1. Focus on topic.
+2. Layout first.
+3. Style for right format.
+4. Preview before saving.
+5. Commit with log message.
 
 ## Management
 
