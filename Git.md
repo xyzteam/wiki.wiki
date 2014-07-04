@@ -28,7 +28,7 @@
     git clone gitbox:test          #克隆远程代码库
     git branch                     #查看所有本地分支（当前所在分支前面有"*"标志)
     git checkout robin             #进入robin分支,如果没有robin分支，请用"git checkout -b robin"
-    git fetch origin develop       #把远程代码库origin分支develop上的更新拉回到本地origin/develop分支
+    git fetch origin develop       #把远程代码库origin分支develop上的拉回到本地origin/develop分支
     git merge origin/develop       #把origin/develop分支上的更新合并到当前本地分支.
     git status                     #查看工作目录的修改状态
     git diff                       #查看diff
@@ -41,7 +41,7 @@
 
     git checkout -b robin          #创建并进入robin分支
     git branch --set-upstream robin origin/robin  #建立tracking, robin => origin/robin
-    git fetch origin develop       #把远程代码库origin分支develop上的更新拉回到本地origin/develop分支
+    git fetch origin develop       #把远程代码库origin分支develop上的拉回到本地origin/develop分支
     git merge origin/develop       #把origin/develop分支上的更新合并到当前本地分支.
 
 
