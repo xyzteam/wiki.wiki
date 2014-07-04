@@ -1,11 +1,11 @@
 ## 在windows上配置git
 
 1. 下载 "git_for_xyz.zip"，解压到本地目录
-2. 进入本地目录"git_for_xyz/git"，运行cmd.bat
-3. 测试git版本,在刚才打开的命令提示符下运行"git --version"，看是否显示版本.
+2. 进入本地目录"git_for_xyz/git"，运行`cmd.bat`
+3. 测试git版本,在刚才打开的命令提示符下运行`git --version`，看是否显示版本.
 4. 更改git配置文件中的user.name和user.email。（注意，默认是我的名字和电子邮件,请改成自己的)
-5. 修改配置:  "git config --global user.name <your name>"和"git config --global user.email <your email>"
-6. 查看更改好的配置"git config user.name"和 "git config user.email"。
+5. 修改配置:  `git config --global user.name <your name>`和`git config --global user.email <your email>`
+6. 查看更改好的配置`git config user.name`和 `git config user.email`。
 
 ## 克隆测试库
 1. 进入本地目录"git_for_xyz/git"，运行cmd.bat
