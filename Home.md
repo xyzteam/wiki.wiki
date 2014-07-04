@@ -5,7 +5,10 @@ This is the Wiki for xyzteam.
 1. Keep topic focus on.
 2. Use code style for `code` and `command`.
 
-## Project Management
+## Management
+
+* [[Project Management]]
+* [[Time Management]]
 
 ## Tech Stack
 
