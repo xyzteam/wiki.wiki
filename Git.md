@@ -39,10 +39,10 @@
     git remote show origin         #查看远程分支origin的具体信息
     git push origin robin:robin    #把当前本地分支robin提交到远程代码库origin的robin分支上
 
-    git checkout -b robin                         #创建并进入robin分支
-    git branch --set-upstream robin origin/robin  #建立tracking关系, 本地分支robin => origin/robin
-    git fetch origin develop                      #把远程代码库origin分支develop上的更新拉回到本地origin/develop分支
-    git merge origin/develop                      #把origin/develop分支上的更新合并到当前本地分支.
+    git checkout -b robin          #创建并进入robin分支
+    git branch --set-upstream robin origin/robin  #建立tracking, robin => origin/robin
+    git fetch origin develop       #把远程代码库origin分支develop上的更新拉回到本地origin/develop分支
+    git merge origin/develop       #把origin/develop分支上的更新合并到当前本地分支.
 
 
 ## 学习资料
