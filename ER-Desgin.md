@@ -1,10 +1,17 @@
-电影
+电影:
+
 movies  电影定义表
+
 cinemas 电影院定义表
+
 cinema_rooms 电影院放映厅定义表
+
 screenings 场次业务表
+
 room_seats 放映厅座位定义表
+
 screening_orders场次订座业务
+
 
 商家
 merchant_types  商户类型定义表
