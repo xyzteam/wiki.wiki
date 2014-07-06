@@ -1,4 +1,4 @@
-1. 电影:
+**电影:**
 
 movies  电影定义表
 
@@ -12,7 +12,7 @@ room_seats 放映厅座位定义表
 
 screening_orders场次订座业务
 
-2. 商家
+**商家**
 
 merchant_types  商户类型定义表
 
@@ -25,7 +25,10 @@ merchant_signitures 商户推荐产品业务表
 merchant_diggs 商户点赞业务表
 
 
-3. 浴室
+**浴室**
+
 bathhouses  浴室定义表
+
 bathhouse_useages 浴室使用情况业务表
+
 bath_data_sync_batches  批处理控制日志表
