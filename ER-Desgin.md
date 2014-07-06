@@ -1,10 +1,8 @@
 电影:
 
-movies  电影定义表
-
-cinemas 电影院定义表
-
-cinema_rooms 电影院放映厅定义表
+1. movies  电影定义表
+2. cinemas 电影院定义表
+3. cinema_rooms 电影院放映厅定义表
 
 screenings 场次业务表
 
