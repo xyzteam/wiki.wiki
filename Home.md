@@ -21,3 +21,6 @@ This is the Wiki for xyzteam.
 
 * [[Linux]]
 * [[Git]]
+
+## Project Related
+* [[ER Desgin]]
