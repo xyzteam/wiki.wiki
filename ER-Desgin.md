@@ -16,6 +16,8 @@ screening_orders场次订座业务
 
 merchant_types  商户类型定义表
 
+merchant_areas  商户区域定义表
+
 merchants  商户业务表
 
 merchant_images  商户图片业务表
