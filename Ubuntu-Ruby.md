@@ -4,6 +4,7 @@
   * git
   * vim
   * tmux (optional)
+  * vsftpd
 
 * runtime
   
