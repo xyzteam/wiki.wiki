@@ -1,7 +1,9 @@
 * server installation
 * basic tools
-** git
-** vim
+
+  * git
+  * vim
+
 * runtime
 ** rbenv ruby2.0.0+
 ** nodejs 0.10.28+
