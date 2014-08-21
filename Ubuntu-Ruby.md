@@ -3,6 +3,7 @@
 
   * git
   * vim
+  * tmux (optional)
 
 * runtime
 
