@@ -22,5 +22,9 @@ This is the Wiki for xyzteam.
 * [[Linux]]
 * [[Git]]
 
+## Deploy
+
+* [[Ubuntu+Ruby]]
+
 ## Project Related
 * [[ER Desgin]]
