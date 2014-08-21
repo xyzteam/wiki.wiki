@@ -5,8 +5,10 @@
   * vim
 
 * runtime
-** rbenv ruby2.0.0+
-** nodejs 0.10.28+
+
+  * rbenv ruby2.0.0+
+  * nodejs 0.10.28+
+
 * http server:nginx
 * app server: unicorn
 * db server:  mysql 5.5
