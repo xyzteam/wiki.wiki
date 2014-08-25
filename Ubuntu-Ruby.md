@@ -5,6 +5,8 @@
   * vim
   * tmux (optional)
   * vsftpd
+  * libssl-dev (for ruby 2.0.0+)
+
 
 * runtime
   
