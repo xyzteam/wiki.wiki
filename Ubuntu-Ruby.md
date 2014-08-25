@@ -18,4 +18,4 @@
 
 ## ruby install doc
 
-* (rbenv install and system wide)[https://gist.github.com/jnx/1256593]
+* [rbenv install and system wide](https://gist.github.com/jnx/1256593)
