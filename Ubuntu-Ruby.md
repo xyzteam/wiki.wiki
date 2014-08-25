@@ -14,3 +14,8 @@
 * http server:nginx
 * app server: unicorn (production env only)
 * db server:  mysql 5.5
+
+
+## ruby install doc
+
+* (rbenv install and system wide)[https://gist.github.com/jnx/1256593]
