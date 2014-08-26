@@ -19,14 +19,6 @@
               libmysql-ruby, lirbmysqlclient-dev
 
 
-
-## Configure ruby & rails & mysql & project
-reference url:
-https://github.com/ruby-china/ruby-china/wiki/Ubuntu-12.04-%E4%B8%8A%E4%BD%BF%E7%94%A8-Nginx-Passenger-%E9%83%A8%E7%BD%B2-Ruby-on-Rails
-
-Difference between the url and actual server:
-rvm<=> rbenv, Passenger <=> Unicorn, Postgresql <=> Mysql
-
 ## rbenv basic
 * [rbenv install and system wide](https://gist.github.com/jnx/1256593)
 * [rbenv guide](https://ruby-china.org/wiki/rbenv-guide)
@@ -44,3 +36,7 @@ rvm<=> rbenv, Passenger <=> Unicorn, Postgresql <=> Mysql
 * 在开发环境下建表： `RAILS_ENV=production bundle exec rake db:create`
         `RAILS_ENV=production bundle exec rake db:migrate`
 * 启动测试服务器：`RAILS_ENV=production bundle exec rails s`
+
+reference url:
+https://github.com/ruby-china/ruby-china/wiki/Ubuntu-12.04-%E4%B8%8A%E4%BD%BF%E7%94%A8-Nginx-Passenger-%E9%83%A8%E7%BD%B2-Ruby-on-Rails
+
