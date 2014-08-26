@@ -19,6 +19,8 @@
 
 
 ## rbenv basic
-
 * [rbenv install and system wide](https://gist.github.com/jnx/1256593)
 * [rbenv guide](https://ruby-china.org/wiki/rbenv-guide)
+## installing shells reference
+* [dotfiles reference](https://github.com/robinshi007/dotfiles)
+
