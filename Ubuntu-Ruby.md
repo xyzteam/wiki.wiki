@@ -36,8 +36,10 @@ rvm<=> rbenv, Passenger <=> Unicorn, Postgresql <=> Mysql
 
 ## deploy project
 
-* `gem install bundler` at first
-* `git clone http://<project/code.git>` and checkout the right branch
-* Go to project folder, run `bundle install`
-* change the "secret.xml" and "database.xml" at "config" folder
-* start the server by `bundle exec rails s`
+* 前提条件：安装bundler gem包：`gem install bundler` at first
+* 克隆代码：`git clone http://<project/code.git>` and checkout the right branch
+* 安装项目所需的gem：Go to project folder, run `bundle install`
+* 修改配置，如数据库名和链接信息：change the "secret.xml" and "database.xml" at "config" folder
+* 建表： `RAILS_ENV=production bundle exec rake db:create`
+        `RAILS_ENV=production bundle exec rake db:migrate`
+* 启动测试服务器：`RAILS_ENV=production bundle exec rails s`
