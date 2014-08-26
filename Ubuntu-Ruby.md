@@ -34,3 +34,10 @@ rvm<=> rbenv, Passenger <=> Unicorn, Postgresql <=> Mysql
 ## installing shells reference
 * [dotfiles reference](https://github.com/robinshi007/dotfiles)
 
+## deploy project
+
+* `gem install bundler` at first
+* `git clone http://<project/code.git>` and checkout the right branch
+* Go to project folder, run `bundle install`
+* change the "secret.xml" and "database.xml" at "config" folder
+* start the server by `bundle exec rails s`
