@@ -15,7 +15,11 @@
 
 * http server:nginx
 * app server: unicorn (production env only)
-* db server:  mysql 5.5
+* db server:  mysql-server (5.5+)
+              libmysql-ruby, lirbmysqlclient-dev
+
+
+
 
 
 ## rbenv basic
