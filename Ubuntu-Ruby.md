@@ -1,4 +1,4 @@
-* server installation
+##server installation
 * basic tools
 
   * git
@@ -20,13 +20,12 @@
 
 
 
-* Configure ruby & rails & mysql & project
+## Configure ruby & rails & mysql & project
 reference url:
 https://github.com/ruby-china/ruby-china/wiki/Ubuntu-12.04-%E4%B8%8A%E4%BD%BF%E7%94%A8-Nginx-Passenger-%E9%83%A8%E7%BD%B2-Ruby-on-Rails
+
 Difference between the url and actual server:
-rvm<=> rbenv
-Passenger <=> Unicorn
-Postgresql <=> Mysql
+rvm<=> rbenv, Passenger <=> Unicorn, Postgresql <=> Mysql
 
 ## rbenv basic
 * [rbenv install and system wide](https://gist.github.com/jnx/1256593)
