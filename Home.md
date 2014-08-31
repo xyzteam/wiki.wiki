@@ -31,4 +31,4 @@ This is the Wiki for xyzteam.
 
 
 ## Test
-* [[EhancementsAndBug]]
+* [[EhancementsAndBugs]]
