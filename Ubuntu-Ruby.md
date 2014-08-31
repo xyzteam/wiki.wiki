@@ -30,6 +30,9 @@
 
 * 前提条件：安装bundler gem包：`gem install bundler` 
 * 克隆代码：`git clone http://<project/code.git>` 
+upload files under git_for_xyz\git\home\
+remove rwx permission for files under home\.ssh
+
 * 检出所用分支：`git checkout <branch name>`
 * 安装项目所需的gem：Go to project folder, run `bundle install`
 * 修改配置文件，如数据库名和链接信息：change the "secret.xml" and "database.xml" at "config" folder
