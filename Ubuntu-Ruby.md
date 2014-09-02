@@ -44,6 +44,8 @@ git checkout b ***
 * 修改配置文件，如数据库名和链接信息：change the "secret.xml" and "database.xml" at "config" folder
 * 在开发环境下建表： `RAILS_ENV=production bundle exec rake db:create`
         `RAILS_ENV=production bundle exec rake db:migrate`
+* download and change configuration files
+   gitweb\robin007\pf
 * 启动测试服务器：`RAILS_ENV=production bundle exec rails s`
 * Allow port: 80, 22(ssh,sftp)
 
