@@ -1,8 +1,10 @@
+## Enhancements And Bugs
 ### 后台问题：
 * 添加一个角色，需要刷新才能继续添加。
 * 需要写脚本，导入访问日志到数据库里。 
+* 备案号和联系邮件,放到footer里面
 
-##Closed Issues
+##Closed Enhancements And Bugs
 ### 后台问题：
 * 创建用户，加提示“用户名（最低5个字符）", --FIXED, CLOSED
 * 修改商户，增加图片时出错。--FIXED, CLOSED
@@ -16,15 +18,4 @@
 
 
 ### 微信问题：
-* 购物连接 -- FIXED
-
-
-### 其他任务
-
-* 备案号和联系邮件,放到footer里面
-
-### 
-
-1. 定微信账号
-2. 测试账号 
- 
+* 购物连接 -- FIXED， 
