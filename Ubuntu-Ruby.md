@@ -27,8 +27,8 @@
 * [dotfiles reference](https://github.com/robinshi007/dotfiles)
 
 ## deploy project
-
 * 前提条件：安装bundler gem包：`gem install bundler` 
+* 安装脚本：git clone git://githum.com/robinshi007/dotfiles.git
 * 克隆代码：`git clone http://<project/code.git>` 
 upload files under git_for_xyz\git\home\
 remove rwx permission for files under home\.ssh (chmod 400 *)
@@ -52,4 +52,3 @@ Unicorn Deploy Reference:
  https://ruby-china.org/topics/471
 
  http://lanvige.github.io/2014/02/20/config-unicorn-with-nginx-for-rails-deploy/
-
