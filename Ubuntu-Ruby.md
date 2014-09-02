@@ -38,6 +38,8 @@ remove rwx permission for files under home\.ssh (chmod 400 *)
 
 * 检出所用分支：`git checkout <branch name>`
 git get source according tag. (v1.0beta) 
+git tag l
+git checkout b ***
 * 安装项目所需的gem：Go to project folder, run `bundle install`
 * 修改配置文件，如数据库名和链接信息：change the "secret.xml" and "database.xml" at "config" folder
 * 在开发环境下建表： `RAILS_ENV=production bundle exec rake db:create`
