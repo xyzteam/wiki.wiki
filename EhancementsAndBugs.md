@@ -4,7 +4,7 @@
 * 需要写脚本，导入访问日志到数据库里。 
 * 备案号和联系邮件,放到footer里面
 * 购物里，购物清单里，下载清单，出错
-* 
+* merchant角色的用户，不能增加推荐商品
 * 
  
 ##Closed Enhancements And Bugs
