@@ -39,6 +39,7 @@ remove rwx permission for files under home\.ssh (chmod 400 *)
 * 在开发环境下建表： `RAILS_ENV=production bundle exec rake db:create`
         `RAILS_ENV=production bundle exec rake db:migrate`
 * 启动测试服务器：`RAILS_ENV=production bundle exec rails s`
+* Allow port: 80, 22(ssh,sftp)
 
 reference url:
 https://github.com/ruby-china/ruby-china/wiki/Ubuntu-12.04-%E4%B8%8A%E4%BD%BF%E7%94%A8-Nginx-Passenger-%E9%83%A8%E7%BD%B2-Ruby-on-Rails
