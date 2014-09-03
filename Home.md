@@ -24,8 +24,8 @@ This is the Wiki for xyzteam.
 
 ## Deploy
 
-* [[UbuntuRuby]]
-* [[LinuxSecurity]]
+* [[Ubuntu+Ruby]]
+* [[Linux Security]]
 
 ## Project Related
 * [[ER Desgin]]
