@@ -3,9 +3,6 @@
 * 添加一个角色，需要刷新才能继续添加。
 * 需要写脚本，导入访问日志到数据库里。 
 * 备案号和联系邮件,放到footer里面
-* 购物里，购物清单里，下载清单，出错  -fixed
-* merchant角色的用户，不能增加推荐商品 --fixed
-* 订单发货时，页面刷新后，需要能够保留原来过滤条件。--fixed
 * 生产环境不能提交修改
 * 生产环境图标不能显示
 * 生产环境所有用到bootstrap或者simple form的格式显示有问题
@@ -20,6 +17,9 @@
  
 ##Closed Enhancements And Bugs
 ### 后台问题：
+* 购物里，购物清单里，下载清单，出错  -fixed,CLOSED
+* merchant角色的用户，不能增加推荐商品 --fixed,CLOSED
+* 订单发货时，页面刷新后，需要能够保留原来过滤条件。--fixed,CLOSED
 * 创建用户，加提示“用户名（最低5个字符）", --FIXED, CLOSED
 * 修改商户，增加图片时出错。--FIXED, CLOSED
 * 新增宝贝，有图片时出错。--FIXED, CLOSED
