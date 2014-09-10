@@ -26,6 +26,7 @@ This is the Wiki for xyzteam.
 
 * [[Ubuntu+Ruby]]
 * [[LinuxPerformanceAndSecurity]]
+* [[Logrotate]]
 
 ## Project Related
 * [[ER Desgin]]
