@@ -1,5 +1,6 @@
 ### Steps
-1. update logrotate config info to /etc/logrotate.d/nginx:
+
+* update logrotate config info to /etc/logrotate.d/nginx:
 
 ```
 /var/log/nginx/*[rs].log {
@@ -12,13 +13,17 @@
  #compress
  #delaycompress
 ```
-2. update cron config info to /etc/crontab:
+* update cron config info to /etc/crontab:
 
 ```
 59 23 * * * root run-parts /etc/cron.daily
 ```
 
+* test config file
 
+```
+logrotate -f /etc/logrotate.d/nginx
+```
 
 
 ## Refer:
