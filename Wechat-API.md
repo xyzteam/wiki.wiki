@@ -1,4 +1,4 @@
-## Basic input for Wechant API
+## Basic input for Wechat API
 
 * AppID
 * AppSecret
