@@ -29,7 +29,9 @@ This is the Wiki for xyzteam.
 * [[Logrotate]]
 
 ## Project Related
+
 * [[ER Desgin]]
+* [[Wechat API]]
 
 
 ## Test
