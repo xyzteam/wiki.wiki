@@ -21,6 +21,7 @@ This is the Wiki for xyzteam.
 
 * [[Linux]]
 * [[Git]]
+* [[MYSQL]]
 
 ## Deploy
 
