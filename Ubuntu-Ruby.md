@@ -1,4 +1,10 @@
-##server installation
+## Ubuntu basic
+*  新建一个用户（尽量不用root账号） `useradd -m -s /bin/bash rbenv`, `passwd rbenv`
+*  用新用户登录，配置基本的软件(git vim vsftpd) `su root`, `apt-get install git-core`
+*  nginx mysql 
+
+
+## Server installation
 * basic tools
 
   * git
