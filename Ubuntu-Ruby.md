@@ -35,7 +35,7 @@
 ## deploy project
 * 前提条件：安装bundler gem包：`gem install bundler` 
 * 图片裁减imagemagick包：`sudo apt-get install imagemagick libmagickwand-dev`
-* 安装脚本：git clone git://githum.com/robinshi007/dotfiles.git
+* 安装脚本：git clone git://github.com/robinshi007/dotfiles.git
 create folder /var/www/
 chown www to user xyzteam
 run git clone command
