@@ -10,7 +10,7 @@
   * git
   * vim
   * tmux (optional)
-  * vsftpd
+  * vsftpd (need to change configuration to enable write permission)
   * libssl-dev (for ruby 2.0.0+)
 
 
@@ -26,7 +26,6 @@
 
 
 ## rbenv basic
-* [rbenv install and system wide](https://gist.github.com/jnx/1256593)
 * [rbenv guide](https://ruby-china.org/wiki/rbenv-guide)
 
 ## installing shells reference
@@ -40,8 +39,9 @@ create folder /var/www/
 chown www to user xyzteam
 run git clone command
 * 克隆代码：`git clone http://<project/code.git>` 
-upload files under git_for_xyz\git\home\
+create home\.ssh folder, upload config and private key
 remove rwx permission for files under home\.ssh (chmod 400 *)
+create folder git_for_xyz, run git clone gitbox:elife
 
 * 检出所用分支：`git checkout <branch name>`
 git get source according tag. (v1.0beta) 
