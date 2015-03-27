@@ -48,8 +48,12 @@ git tag l
 git checkout b ***
 * 安装项目所需的gem：Go to project folder, run `bundle install`
 * 修改配置文件，如数据库名和链接信息：change the "secret.xml" and "database.xml" at "config" folder
-* 在开发环境下建表： `RAILS_ENV=production bundle exec rake db:create`
-        `RAILS_ENV=production bundle exec rake db:migrate`
+* 在development or production环境下建表：
+  RAILS_ENV=development bundle exec rake db:create
+or
+ `RAILS_ENV=production bundle exec rake db:create`
+other commands:
+ `RAILS_ENV=production bundle exec rake db:migrate`
 rake assets:precompile
 * 启动测试服务器：`RAILS_ENV=production bundle exec rails s`
 * Allow port: 80, 22(ssh,sftp)
