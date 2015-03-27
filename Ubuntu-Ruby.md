@@ -1,6 +1,6 @@
 ## Ubuntu basic
 *  新建一个用户（尽量不用root账号） `useradd -m -s /bin/bash rbenv`, `passwd rbenv`
-*  用新用户登录，配置基本的软件(git vim vsftpd) `su root`, `apt-get install git-core`
+*  用新用户登录，配置基本的软件 `su root`, `apt-get install git-core`
 *  nginx mysql 
 
 
@@ -12,6 +12,8 @@
   * tmux (optional)
   * vsftpd (need to change configuration to enable write permission)
   * libssl-dev (for ruby 2.0.0+)
+  * mysql, nginx
+  * unicorn ( only for production server)
 
 
 * runtime
@@ -19,7 +21,7 @@
   * rbenv ruby2.0.0+
   * nodejs 0.10.28+
 
-* http server:nginx
+* http server:nginx ( can use rails without nginx also)
 * app server: unicorn (production env only)
 * db server:  mysql-server (5.5+)
               libmysql-ruby, lirbmysqlclient-dev
@@ -28,13 +30,10 @@
 ## rbenv basic
 * [rbenv guide](https://ruby-china.org/wiki/rbenv-guide)
 
-## installing shells reference
-* [dotfiles reference](https://github.com/robinshi007/dotfiles)
-
 ## deploy project
 * 前提条件：安装bundler gem包：`gem install bundler` 
 * 图片裁减imagemagick包：`sudo apt-get install imagemagick libmagickwand-dev`
-* 安装脚本：git clone git://github.com/robinshi007/dotfiles.git
+* 安装脚本：
 create folder /var/www/
 chown www to user xyzteam
 run git clone command
@@ -57,6 +56,10 @@ git checkout b ***
    rake assets:precompile
 * 启动测试服务器：`RAILS_ENV=production bundle exec rails s`
 * Allow port: 80, 22(ssh,sftp)
+
+## installing shells reference
+* [dotfiles reference](https://github.com/robinshi007/dotfiles)
+
 
 reference url:
 https://github.com/ruby-china/ruby-china/wiki/Ubuntu-12.04-%E4%B8%8A%E4%BD%BF%E7%94%A8-Nginx-Passenger-%E9%83%A8%E7%BD%B2-Ruby-on-Rails
