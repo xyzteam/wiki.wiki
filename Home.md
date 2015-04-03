@@ -16,13 +16,10 @@ This is the Wiki for xyzteam.
 ## Tech Stack
 
 * [[Ruby]]
-
-## Skills
-
 * [[Linux]]
 * [[Git]]
 * [[MYSQL]]
-
+* [[组件化]]
 ## Deploy
 
 * [[Ubuntu+Ruby]]
