@@ -20,6 +20,7 @@ This is the Wiki for xyzteam.
 * [[Git]]
 * [[MYSQL]]
 * [[组件化]]
+* [[hadoop]]
 ## Deploy
 
 * [[Ubuntu+Ruby]]
