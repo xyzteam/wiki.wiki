@@ -1,6 +1,7 @@
 ## Ubuntu basic
 *  新建一个用户（尽量不用root账号） `useradd -m -s /bin/bash rbenv`, `passwd rbenv`
-*  用新用户登录，配置基本的软件 `su root`, `apt-get install git-core`
+*  用新用户登录，配置基本的软件 `su root`, `apt-get install git-core`;
+dpkg -l *j*  (List available packages)
 *  nginx mysql 
 
 
