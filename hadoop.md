@@ -1,9 +1,11 @@
-Hadoop introduction
-Search in baidu
 
 如何用形象的比喻描述大数据的技术生态？
 http://www.zhihu.com/question/27974418
 
+Hadoop  http://baike.baidu.com/
+Hive http://bake.baidu.com
+
+Search it in baidu baike
 使用 Hive 作为 ETL 或 ELT 工具
 http://www.ibm.com/developerworks/cn/data/library/bd-hivetool/
 
