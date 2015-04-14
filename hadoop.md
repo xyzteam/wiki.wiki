@@ -12,6 +12,8 @@ Hive, http://bake.baidu.com,  http://hive.apache.org
 Hive Instllation guide
 https://cwiki.apache.org/confluence/display/Hive/GettingStarted
 
+Sqoop
+http://sqoop.apache.org/
 
 Hadoop guide in Chinese Language
 http://hadoop.apache.org/docs/r1.0.4/cn/
