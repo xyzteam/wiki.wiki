@@ -27,6 +27,7 @@
 
     git clone gitbox:test          #克隆远程代码库
     git branch                     #查看所有本地分支（当前所在分支前面有"*"标志)
+    git branch -r                  #查看所有远程分支
     git checkout robin             #进入robin分支,如果没有robin分支，请用"git checkout -b robin"
     git fetch origin develop       #把远程代码库origin分支develop上的拉回到本地origin/develop分支
     git merge origin/develop       #把origin/develop分支上的更新合并到当前本地分支.
@@ -35,8 +36,8 @@
     git add .                      #把修改添加到索引区（又称暂存区）
     git diff --cached              #查看索引区的diff
     git commit -m "your message"   #提交代码到当前分支并填写提交的message
-    git remote                     #查看远程分支
-    git remote show origin         #查看远程分支origin的具体信息
+    git remote                     #查看远程主机
+    git remote show origin         #查看远程主机origin的具体信息
     git push origin robin:robin    #把当前本地分支robin提交到远程代码库origin的robin分支上
 
     git checkout -b robin          #创建并进入robin分支
