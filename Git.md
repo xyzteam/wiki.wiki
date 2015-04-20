@@ -29,6 +29,7 @@
     git branch                     #查看所有本地分支（当前所在分支前面有"*"标志)
     git branch -r                  #查看所有远程分支
     git checkout robin             #进入robin分支,如果没有robin分支，请用"git checkout -b robin"
+    git checkout -b topic robin    # create local topic with branch
     git fetch origin develop       #把远程代码库origin分支develop上的拉回到本地origin/develop分支
     git merge origin/develop       #把origin/develop分支上的更新合并到当前本地分支.
     git status                     #查看工作目录的修改状态
