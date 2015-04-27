@@ -90,9 +90,10 @@ reference url:
 https://github.com/ruby-china/ruby-china/wiki/Ubuntu-12.04-%E4%B8%8A%E4%BD%BF%E7%94%A8-Nginx-Passenger-%E9%83%A8%E7%BD%B2-Ruby-on-Rails
 
 Unicorn Deploy Reference:
- http://www.libuchao.com/2014/01/13/deploy-ruby-on-rails-with-nginx-and-unicorn
- https://gist.github.com/keikubo/2129714
- https://ruby-china.org/topics/471
- http://lanvige.github.io/2014/02/20/config-unicorn-with-nginx-for-rails-deploy/
+
+* http://www.libuchao.com/2014/01/13/deploy-ruby-on-rails-with-nginx-and-unicorn
+* https://gist.github.com/keikubo/2129714
+* https://ruby-china.org/topics/471
+* http://lanvige.github.io/2014/02/20/config-unicorn-with-nginx-for-rails-deploy/
 
 [dotfiles reference](https://github.com/robinshi007/dotfiles)
