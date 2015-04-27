@@ -83,6 +83,14 @@ rake assets:precompile
 * unicorn: /var/www/elife/log/*.log
 * mysql: /var/log/mysql/*.log
 
+## 备份和恢复脚本
+
+* backup： `. /var/www/elife/config/backup.sh`
+* restore: `. /var/www/elife/config/restore.sh`
+
+备份默认上传到xyzteam.com的ftp上面， 备份数据库是ssd_production.
+mysql使用的mysqldump命令进行的冷备份.
+这两个都是bash脚本，自己可以定制。
 
 ------------------------------------
 
