@@ -60,10 +60,19 @@ rake assets:precompile
 * Allow port: 80, 22(ssh,sftp)
 
 ## Config nginx and unicorn
-* config  and use nginx
-   /etc/nginx/nginx.conf
+* nginx: copy config
+   `sudo cp /var/www/elife/config/linux/nginx.conf /etc/nginx/nginx.conf`
+   `sudo chown root /etc/nginx/nginx.conf`
 
-* config unicorn only on production env.
+* unicorn: copy config.
+  `sudo cp /var/www/elife/cofnig/linux/unicorn /etc/init.d/unicorn`
+  `sudo chown root /etc/init.d/unicorn`
+
+## Start the nginx and unicorn service
+
+* compile asset files: `cd /var/www/elife &&  . u-compile-assets.sh`
+* start unicorn service: `cd /var/www/elife &&  . u-server-restart.sh`
+* restrat nginx and mysql: `sudo service nginx restart && sudo service mysql restart`
 
 ## installing shells reference
 * [dotfiles reference](https://github.com/robinshi007/dotfiles)
