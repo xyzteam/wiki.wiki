@@ -65,8 +65,10 @@ rake assets:precompile
    `sudo chown root /etc/nginx/nginx.conf`
 
 * unicorn: copy config.
-  `sudo cp /var/www/elife/cofnig/linux/unicorn /etc/init.d/unicorn`
+  `sudo cp /var/www/elife/config/linux/unicorn /etc/init.d/unicorn`
   `sudo chown root /etc/init.d/unicorn`
+
+请查看上面的 nginx.conf和unicorn文件，注意文件路径和用户是否需要修改。默认部署用户是xyzteam， 默认部署路径是/var/www/elife。
 
 ## Start the nginx and unicorn service
 
@@ -77,6 +79,12 @@ rake assets:precompile
 ## installing shells reference
 * [dotfiles reference](https://github.com/robinshi007/dotfiles)
 
+
+## 诊断和日志文件
+
+* nginx: /var/log/ngnix/*.log
+* unicorn: /var/www/elife/log/*.log
+* mysql: /var/log/mysql/*.log
 
 reference url:
 https://github.com/ruby-china/ruby-china/wiki/Ubuntu-12.04-%E4%B8%8A%E4%BD%BF%E7%94%A8-Nginx-Passenger-%E9%83%A8%E7%BD%B2-Ruby-on-Rails
