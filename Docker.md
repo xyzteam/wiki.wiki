@@ -1,14 +1,21 @@
 ## Install Docker
 * Docker Offcial site http://www.docker.com/
 * Installation guide on ubuntu  https://docs.docker.com/installation/ubuntulinux/
+* User guide http://docs.docker.com/userguide/ 
 
 Tips
-1. Create a user to install docker;
+* Create a user to install docker;
 useradd -m -s /bin/bash rbenv, passwd rbenv;
-2. Need run "wget -qO- https://get.docker.com/ | sh" some times to connect the server.
-3. Need to add current user into docker group;
+* Need run "wget -qO- https://get.docker.com/ | sh" some times to connect the server.
+* Need to add current user into docker group;
 usermod -aG docker <your-user-name>;
 
 ##Download Ubuntu image and create ssh image
+* Create ssh image on Ubuntu https://docs.docker.com/examples/running_ssh_service/
+* Tips
+** Default password of root is: screencast
+** Learn images  http://docs.docker.com/userguide/dockerimages/
+** Lean containers http://docs.docker.com/userguide/usingdocker/
 
 ##SSH to the new server
+* use the passport and user in steps before
