@@ -12,10 +12,11 @@ usermod -aG docker <your-user-name>;
 
 ##Download Ubuntu image and create ssh image
 * Create ssh image on Ubuntu https://docs.docker.com/examples/running_ssh_service/
-* Tips
-** Default password of root is: screencast
-** Learn images  http://docs.docker.com/userguide/dockerimages/
-** Lean containers http://docs.docker.com/userguide/usingdocker/
+
+Tips
+* Default password of root is: screencast
+* Learn images  http://docs.docker.com/userguide/dockerimages/
+* Lean containers http://docs.docker.com/userguide/usingdocker/
 
 ##SSH to the new server
 * use the passport and user in steps before
