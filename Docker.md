@@ -1,6 +1,6 @@
-#Install Docker
-*Docker Offcial site http://www.docker.com/
-*Installation guide on ubuntu  https://docs.docker.com/installation/ubuntulinux/
+# Install Docker
+* Docker Offcial site http://www.docker.com/
+* Installation guide on ubuntu  https://docs.docker.com/installation/ubuntulinux/
 
 Tips
 1, Create a user to install docker;
