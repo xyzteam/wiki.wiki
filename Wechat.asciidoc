@@ -1,5 +1,12 @@
-一些预定义的URL，备查。
-----------------------
+## Basic input for Wechat API
+
+* AppID
+* AppSecret
+* PaySignKey
+* partnerId
+* partnerKey
+
+##一些预定义的URL，备查。
 微信店铺支付授权目录   
 http://www.xyzteam.com/wechat/wxpay/
 
