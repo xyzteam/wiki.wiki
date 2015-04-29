@@ -1,0 +1,16 @@
+一些预定义的URL，备查。
+----------------------
+微信店铺支付授权目录   
+http://www.xyzteam.com/wechat/wxpay/
+
+微信店铺支付请求实例  
+http://www.xyzteam.com/wechat/wxpay/pay
+
+微信店铺Native原生支付回调URL
+http://www.xyzteam.com/wechat/wxpay/getpackage
+
+微信店铺维权通知URL
+http://www.xyzteam.com/wechat/wxpay/payfeedback
+
+微信店铺告警通知URL
+http://www.xyzteam.com/wechat/wxpay/warning
