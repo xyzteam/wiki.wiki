@@ -22,6 +22,8 @@ This is the Wiki for xyzteam.
 * [[组件化]]
 * [[hadoop]]
 * [[Docker]]
+* [[Wechat]]
+
 ## Deploy
 
 * [[Ubuntu+Ruby]]
