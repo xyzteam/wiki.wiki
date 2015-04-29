@@ -20,5 +20,6 @@ Tips
 
 ##SSH to the new server
 * Start server:  docker run -d -p 11022:22 -p 11080:80 --name ssh2 yejunhot/ubuntu_ssh:v2
-
 * use the passport and user in steps before
+* save and load running container
+http://www.jamescoyle.net/how-to/1512-export-and-import-a-docker-image-between-nodes
