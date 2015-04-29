@@ -1,0 +1,4 @@
+##Create user
+ * useradd -m -s /bin/bash rbenv 
+ * passwd rbenv  
+ * add sudo group:  usermod -aG sudo <username>
