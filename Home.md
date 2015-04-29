@@ -29,6 +29,7 @@ This is the Wiki for xyzteam.
 * [[Ubuntu+Ruby]]
 * [[LinuxPerformanceAndSecurity]]
 * [[Logrotate]]
+* [[阿里云]]
 
 ## Project Related
 
