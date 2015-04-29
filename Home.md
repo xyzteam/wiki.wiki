@@ -34,8 +34,6 @@ This is the Wiki for xyzteam.
 ## Project Related
 
 * [[ER Desgin]]
-* [[Wechat API]]
-
 
 ## Test
 * [[EhancementsAndBugs]]
