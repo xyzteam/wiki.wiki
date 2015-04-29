@@ -1,11 +1,11 @@
 
 阿里云的代备案系统还是很透明的，具体准备材料和流程如下：
 
-1. 备选的是阿里云代备案管理系统， 登录地址 http://aliyun.gein.cn/webbaaliyun/login.action
-2. 需要的准备材料： 个人有效证件原件扫描件， 主办单位有效证件（可复印件加公章）扫描件，待真实性核验还需要拍照上传核验。详见参考资料1。
-3. 备案流程： 因为这次备案是首次备案，流程详见参考资料2.  
+* 备选的是阿里云代备案管理系统， 登录地址 http://aliyun.gein.cn/webbaaliyun/login.action
+* 需要的准备材料： 个人有效证件原件扫描件， 主办单位有效证件（可复印件加公章）扫描件，待真实性核验还需要拍照上传核验。详见参考资料1。
+* 备案流程： 因为这次备案是首次备案，流程详见参考资料2.  
 
 代备案管理系统参考资料：
-1.备案前期准备资料简介：http://help.aliyun.com/guide?spm=0.0.0.0.0bfSC2&helpId=2192
-2.首次备案：http://help.aliyun.com/guide?spm=0.0.0.0.tRUZhL&helpId=875
-3. 其他文档：http://help.aliyun.com/guide?spm=0.0.0.0.3HG2V7&lastSortId=284
+* 备案前期准备资料简介：http://help.aliyun.com/guide?spm=0.0.0.0.0bfSC2&helpId=2192
+* 首次备案：http://help.aliyun.com/guide?spm=0.0.0.0.tRUZhL&helpId=875
+* 其他文档：http://help.aliyun.com/guide?spm=0.0.0.0.3HG2V7&lastSortId=284
