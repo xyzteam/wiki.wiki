@@ -6,7 +6,7 @@
 * partnerId
 * partnerKey
 
-##一些预定义的URL，备查。
+## 一些预定义的URL，备查。
 微信店铺支付授权目录   
 http://www.xyzteam.com/wechat/wxpay/
 
