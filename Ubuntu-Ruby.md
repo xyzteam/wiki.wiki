@@ -41,14 +41,13 @@ dpkg -l *j*  (List available packages)
 ## deploy project
 * 前提条件：安装bundler gem包：`gem install bundler` 
 * 图片裁减imagemagick包：`sudo apt-get install imagemagick libmagickwand-dev`
-* 安装脚本：
-create folder /var/www/
-chown www to user xyzteam
-run git clone command
-* 克隆代码：`git clone http://<project/code.git>` 
-create home\.ssh folder, upload config and private key
-remove rwx permission for files under home\.ssh (chmod 400 *)
-create folder git_for_xyz, run git clone gitbox:elife
+* 克隆代码：
+
+   * create home\.ssh folder, upload ssh config file and private key ( ask administrator )
+   * remove rwx permission for files under home\.ssh (chmod 400 *)
+   * create folder /var/www/
+   * chown www to user xyzteam
+   * run git clone gitbox:elife
 
 * 检出所用分支：`git checkout <branch name>`
 git get source according tag. (v1.0beta) 
