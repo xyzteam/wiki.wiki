@@ -9,7 +9,7 @@ dpkg -l *j*  (List available packages)
 * apt sources文件为 `/etc/apt/sources.list`
 * 把sources.list文件中的'http://archive.ubuntu.com/ubuntu' 全部替换为 'http://mirrors.aliyun.com/ubuntu', 推荐用vim编辑
 * 更新apt索引文件：`sudo apt-get update`
-* 然后就可以用aliyun的源来安装软件包了，如 `sudo apt-get install git-core vim`
+* 然后就可以用aliyun的源来安装软件包了，例如 `sudo apt-get install git-core vim`
 
 ## Server installation
 * basic tools
