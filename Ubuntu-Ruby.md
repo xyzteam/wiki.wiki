@@ -4,6 +4,10 @@
 dpkg -l *j*  (List available packages)
 *  nginx mysql 
 
+## 更新apt源为aliyun
+
+* apt sources文件为 `/etc/apt/sources.list`
+* 把sources.list文件中的'http://archive.ubuntu.com/ubuntu'全部替换为'http://mirrors.aliyun.com/ubuntu', 推荐用vim编辑
 
 ## Server installation
 * basic tools
@@ -29,7 +33,6 @@ dpkg -l *j*  (List available packages)
 
 
 ## rbenv basic
-
 * 安装开发工具和开发库
 `sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev`
 * [rbenv guide](https://ruby-china.org/wiki/rbenv-guide)
