@@ -7,7 +7,7 @@ dpkg -l *j*  (List available packages)
 ## 更新apt源为aliyun
 
 * apt sources文件为 `/etc/apt/sources.list`
-* 把sources.list文件中的'http://archive.ubuntu.com/ubuntu'全部替换为'http://mirrors.aliyun.com/ubuntu', 推荐用vim编辑
+* 把sources.list文件中的'http://archive.ubuntu.com/ubuntu' 全部替换为 'http://mirrors.aliyun.com/ubuntu', 推荐用vim编辑
 
 ## Server installation
 * basic tools
