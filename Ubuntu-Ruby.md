@@ -43,11 +43,11 @@ dpkg -l *j*  (List available packages)
 * 图片裁减imagemagick包：`sudo apt-get install imagemagick libmagickwand-dev`
 * 克隆代码：
 
-   * create home\.ssh folder, upload ssh config file and private key ( ask administrator )
-   * remove rwx permission for files under home\.ssh (chmod 400 *)
-   * create folder /var/www/
-   * chown www to user xyzteam
-   * run git clone gitbox:elife
+   * create home\.ssh folder, upload ssh config file and private key ( ask administrator ) /home/rbenv/.ssh with user rbenv
+   * remove rwx permission for files under home\.ssh (chmod 400 *) with user rbenv
+   * create folder /var/www/ with root mkdir /var/www
+   * chown www to user xyzteam  with root
+   * run git clone gitbox:elife /var/www  with rbenv
 
 * 检出所用分支：`git checkout <branch name>`
 git get source according tag. (v1.0beta) 
