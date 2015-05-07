@@ -22,3 +22,7 @@ Tips
 * Start server:  docker run -d -p 11022:22 -p 11080:80 --name ssh2 yejunhot/ubuntu_ssh:v2
 * use the passport and user in steps before
 * 在节点之间导出和导入 DOCKER 镜像 http://www.tuicool.com/articles/emYVRzv
+
+##Reference
+* Docker终极指南：为什么Docker能做这么多事(1) 
+http://www.d1net.com/cloud/tech/328470.html
