@@ -9,6 +9,7 @@
 * `sudo apt-get install ansible`
 
 ## Inventory defines hosts(servers)
+
 default inventory file: /etc/ansible/hosts
 
 ~~~~~ hosts
@@ -39,11 +40,13 @@ all - Use all defined servers from the inventory file
 
 
 ## Modules
+
 Ansible uses "modules" to accomplish most of its Tasks. Modules can do things like install software, copy files, use templates and much more
 
 `ansible all -s -m shell -a 'apt-get install nginx'`
 
 `ansible all -s -m apt -a 'pkg=nginx state=installed update_cache=true'`
+
 This will use the apt module to update the repository cache and install Nginx (if not installed).
 
 Going over the command:
