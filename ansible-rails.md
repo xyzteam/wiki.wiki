@@ -1,4 +1,5 @@
 1. Installation
+
 >sudo easy_install pip
 >sudo pip install ansible
 >ansible --version           # check installation
