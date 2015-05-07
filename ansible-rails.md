@@ -69,9 +69,9 @@ Playbooks can run multiple Tasks and provide some more advanced functionality th
       service: name=nginx state=started
 ~~~~~
 
-`ansible-playbook -s nginx.yml`
+* `ansible-playbook -s nginx.yml`
  -s means using sudo
-`ansible-playbook -i hosts.ini bootstrap.yml --user root`
+* `ansible-playbook -i hosts.ini bootstrap.yml --user root`
 
 ### Handler
 
