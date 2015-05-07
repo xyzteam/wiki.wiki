@@ -20,6 +20,8 @@ Tips
 
 ##SSH to the new server
 * Start server:  docker run -d -p 11022:22 -p 11080:80 --name ssh2 yejunhot/ubuntu_ssh:v2
+* Stop server: docker stop ****
+* Commit image: docker commit *** mynewimage:v**
 * use the passport and user in steps before
 * 在节点之间导出和导入 DOCKER 镜像 http://www.tuicool.com/articles/emYVRzv
 
