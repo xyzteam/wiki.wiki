@@ -19,7 +19,7 @@ Tips
 * Lean containers http://docs.docker.com/userguide/usingdocker/
 
 ##SSH to the new server
-* Start server:  docker run -d -p 11022:22 -p 11080:80 --name ssh2 yejunhot/ubuntu_ssh:v2
+* Start server:  docker run -d -p 10022:22 -p 10080:80 -p 13000:3000 -p 13306:3306 --name ssh2 yejunhot/ubuntu_ssh:v2
 * Stop server: docker stop ****
 * Commit image: docker commit *** mynewimage:v**
 * use the passport and user in steps before
