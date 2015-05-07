@@ -1,4 +1,4 @@
-1. Installation
+## Installation
 
 * `sudo easy_install pip`
 * `sudo pip install ansible`
@@ -8,7 +8,7 @@
 * `sudo apt-get update`
 * `sudo apt-get install ansible`
 
-2. Inventory defines hosts(servers)
+## Inventory defines hosts(servers)
 default inventory file: /etc/ansible/hosts
 
 ~~~~~ hosts
@@ -19,10 +19,10 @@ default inventory file: /etc/ansible/hosts
 127.0.0.1
 ~~~~~
 
-`echo "127.0.0.1" > ~/ansible_hosts`
-`export ANSIBLE_HOSTS=~/ansible_hosts`
+* `echo "127.0.0.1" > ~/ansible_hosts`
+* `export ANSIBLE_HOSTS=~/ansible_hosts`
 
-3. Running commands
+## Running commands
 Once we have an inventory configured, we can start running Tasks against the defined servers.
 Ansible will assume you have SSH access available to your servers, usually based on SSH-Key.
 
@@ -38,7 +38,7 @@ all - Use all defined servers from the inventory file
 
 
 
-4.  Modules
+## Modules
 Ansible uses "modules" to accomplish most of its Tasks. Modules can do things like install software, copy files, use templates and much more
 
 `ansible all -s -m shell -a 'apt-get install nginx'`
@@ -52,8 +52,8 @@ all - Run on all defined hosts from the inventory file
 -m apt - Use the apt module
 -a 'pkg=nginx state=installed update_cache=true' - Provide the arguments for the apt module, including the package name, our desired end state and whether to update the package repository cache or not
 
-5. Playbook
-5.1 Task
+## Playbook
+### Task
 Playbooks can run multiple Tasks and provide some more advanced functionality that we would miss out on using ad-hoc commands. Playbooks and Roles in Ansible all use Yaml.
 ~~~~~ nginx.yml
 ---
@@ -72,3 +72,8 @@ Playbooks can run multiple Tasks and provide some more advanced functionality th
 `ansible-playbook -s nginx.yml`
  -s means using sudo
 `ansible-playbook -i hosts.ini bootstrap.yml --user root`
+
+### Handler
+
+A Handler will take an action when called by an event it listens for.
+This particular Handler uses the Service module, which can start, stop, restart, reload (and so on) system services. Here we simply tell Ansible that we want Nginx to be started.
