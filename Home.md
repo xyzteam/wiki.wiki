@@ -31,6 +31,7 @@ This is the Wiki for xyzteam.
 * [[LinuxPerformanceAndSecurity]]
 * [[Logrotate]]
 * [[阿里云]]
+* [[ansible+rails]]
 
 
 ## Project Related
