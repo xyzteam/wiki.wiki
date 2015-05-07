@@ -1,12 +1,12 @@
 1. Installation
 
-`sudo easy_install pip`
-`sudo pip install ansible`
-`ansible --version           # check installation`
-`sudo apt-get install software-properties-common`
-`sudo apt-add-repository ppa:ansible/ansible`
-`sudo apt-get update`
-`sudo apt-get install ansible`
+* `sudo easy_install pip`
+* `sudo pip install ansible`
+* `ansible --version           # check installation`
+* `sudo apt-get install software-properties-common`
+* `sudo apt-add-repository ppa:ansible/ansible`
+* `sudo apt-get update`
+* `sudo apt-get install ansible`
 
 2. Inventory defines hosts(servers)
 default inventory file: /etc/ansible/hosts
