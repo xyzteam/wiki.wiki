@@ -21,7 +21,7 @@ Tips
 ## Start servers
 * Start server:  
   * docker run -d -p 20022:22 -p 23306:3306 --name db -v /data supervisord
-  * docker run -d -p 30022:22 -p 30080:80 --name rails --link db:db supervisord
+  * docker run -d -p 30022:22 -p 30080:80 -p 33000:3000 --name rails --link db:db supervisord
 
   * docker run -d -p 10022:22 -p 10080:80 -p 13000:3000 -p 13306:3306 --name ssh2 yejunhot/ubuntu_ssh:v2
 * Stop server: docker stop ****
