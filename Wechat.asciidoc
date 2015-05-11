@@ -1,8 +1,9 @@
-## 开发测试
+## 开发环境测试
 * 临时申请了一个测试页面，没有特定的测试账号
 * 关注后，发送“auth”，会返回测试地址
 
-## 生产环境，需要根据微信公众平台里的appid和appsecret去修改项目文件：
+## 生产环境
+* 需要根据微信公众平台里的appid和appsecret去修改项目文件：
 * 微信登录：config/secrets.yml
 * 微信代理：wechat-ruby/lib/wechat-ruby.rb
 
