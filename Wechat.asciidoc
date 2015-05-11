@@ -1,6 +1,6 @@
 ## 配置微信appid和appsecret：
-1.微信登录：config/secrets.yml
-2.微信代理：wechat-ruby/lib/wechat-ruby.rb
+* 微信登录：config/secrets.yml
+* 微信代理：wechat-ruby/lib/wechat-ruby.rb
 
 ## Basic input for Wechat API
 
