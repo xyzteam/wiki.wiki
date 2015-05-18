@@ -8,10 +8,6 @@ This is the Wiki for xyzteam.
 4. Preview before saving.
 5. Commit with log message.
 
-## Management
-
-* [[Project Management]]
-* [[Time Management]]
 
 ## Tech Stack
 
@@ -33,7 +29,12 @@ This is the Wiki for xyzteam.
 * [[阿里云]]
 * [[ansible+rails]]
 
+## Management
+
+* [[Project Management]]
+* [[Time Management]]
 
 ## Project Related
 
 * [[ER Desgin]]
+* [[外包]]
