@@ -20,6 +20,7 @@ This is the Wiki for xyzteam.
 * [[Docker]]
 * [[Wechat]]
 * [[Network]]
+* [[Selenium]]
 
 ## Deploy
 
