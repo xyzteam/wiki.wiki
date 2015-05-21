@@ -1,3 +1,3 @@
 ## Tips
 update administrator password
-http://www.doc88.com/p-1827101184839.html
+http://blog.sina.com.cn/s/blog_53864cba0100kvqs.html
