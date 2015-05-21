@@ -40,7 +40,7 @@ http://dragon.ptcnet.ptc.com:8080/
 ## Windchill selenium testing
 -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=8000 -Dcom.ptc.test.selenium=true -Dcom.ptc.test.selenium.conf=C:\PTC\Selenium\repos\radar\radar.properties
 
--Dcom.ptc.test.selenium=true -Dcom.ptc.test.selenium.conf=C:\PTC\Selenium\Test\radar.properties
+-Dcom.ptc.test.selenium=true -Dcom.ptc.test.selenium.conf=C:\PTC\radar.properties
 
 java -Xms512M -Xmx1024M -jar radar.jar -f radar.properties -r
 
