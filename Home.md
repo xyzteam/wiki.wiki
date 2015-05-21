@@ -22,6 +22,7 @@ This is the Wiki for xyzteam.
 * [[Wechat]]
 * [[Network]]
 * [[Selenium]]
+* [[Sharepoint]]
 
 ## Deploy
 
