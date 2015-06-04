@@ -44,12 +44,8 @@ http://dragon.ptcnet.ptc.com:8080/
 
 java -Xms512M -Xmx1024M -jar radar.jar -f radar.properties -r
 
+/netmarkets/jsp/util/getNumKeyValue.jsp?key=130.13e
 
-java -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=8000 -jar radar.jar -f radar.properties -r 
-
-jdb -connect com.sun.jdi.SocketAttach:port=8000
-
-http://lqmuiw08rt-sh.ptcnet.ptc.com:3550/PDMPJL100
 
 http://ah-git
 
