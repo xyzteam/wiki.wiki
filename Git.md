@@ -48,6 +48,7 @@
 
 ## Commit changes
 ``
+
 git add .
 git commit
 git push origin <branch name>
