@@ -46,6 +46,12 @@
     git fetch origin develop       #把远程代码库origin分支develop上的拉回到本地origin/develop分支
     git merge origin/develop       #把origin/develop分支上的更新合并到当前本地分支.
 
+## Git server
+配置gitolite的文档
+https://www.digitalocean.com/community/tutorials/how-to-use-gitolite-to-control-access-to-a-git-server-on-an-ubuntu-12-04-vps
+http://blog.countableset.ch/2012/04/29/ubuntu-12-dot-04-installing-gitolite-and-gitweb/
+
+
 
 ## 学习资料
 
