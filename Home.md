@@ -17,15 +17,15 @@ This is the Wiki for xyzteam.
 * [[MYSQL]]
 * [[组件化]]
 * [[hadoop]]
-* [[Docker]]
-* [[VitualBox]]
 * [[Wechat]]
-* [[Network]]
 * [[Selenium]]
 * [[Sharepoint]]
 
 ## Deploy
 
+* [[Docker]]
+* [[VitualBox]]
+* [[Network]]
 * [[Ubuntu+Ruby]]
 * [[LinuxPerformanceAndSecurity]]
 * [[Logrotate]]
