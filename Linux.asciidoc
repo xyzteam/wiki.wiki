@@ -2,3 +2,5 @@
  * useradd -m -s /bin/bash rbenv 
  * passwd rbenv  
  * add sudo group:  usermod -aG sudo <username>
+ * grep -r -l 'seachwords' *
+ * find . -name '*searchwords*'
