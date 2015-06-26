@@ -40,6 +40,6 @@ This is the Wiki for xyzteam.
 ## Project Related
 
 * [[ER Desgin]]
-* [[外包]]
+* [[Freelancer]]
 * [[PTC]]
 * [[Startup]]
