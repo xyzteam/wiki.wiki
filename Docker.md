@@ -35,3 +35,5 @@ Tips
 ## Tips
 Fix locale issue:  http://www.2cto.com/os/201303/198073.html
 Start unicorn issue: rm /tmp/sockets/*
+
+
