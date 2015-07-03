@@ -15,6 +15,13 @@
 * partnerId
 * partnerKey
 
+## Cient Cache problem
+Could not authenticate you from wechat for "Failed to connect"
+Need to update 3 files:
+session_store.rb
+initializers/devise.rb
+secrets.yml
+
 ## 一些预定义的URL，备查。
 微信店铺支付授权目录   
 http://www.xyzteam.com/wechat/wxpay/
