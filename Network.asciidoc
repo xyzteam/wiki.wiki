@@ -1,4 +1,6 @@
 nmap
 http://jingyan.baidu.com/article/47a29f24312010c0142399f1.html
 
-netstat -a
+netstat -nt
+
+tcpdump host **
