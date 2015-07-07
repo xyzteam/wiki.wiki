@@ -3,4 +3,4 @@ http://jingyan.baidu.com/article/47a29f24312010c0142399f1.html
 
 netstat -nt
 
-tcpdump -i eth1 host **
+tcpdump -i eth1 -b ip and not host 210.22.93.244 and src host 112.124.8.13
