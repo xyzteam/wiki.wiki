@@ -3,4 +3,4 @@ http://jingyan.baidu.com/article/47a29f24312010c0142399f1.html
 
 netstat -nt
 
-tcpdump host **
+tcpdump -i eth1 host **
